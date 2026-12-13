@@ -1,6 +1,4 @@
-## 👋 Hey, I'm Roberto. 
-
-🎓 Computer Engineering at [Inteli](https://www.inteli.edu.br/) – Class of 2027
+## 👋 Hey, I'm Roberto
 
  I like machine learning and deep learning
  
